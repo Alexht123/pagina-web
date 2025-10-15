@@ -1,0 +1,18 @@
+body{
+    background-color: hsl(271, 76%, 53%);
+
+}
+section{
+     background-color: hsl(240, 67%, 24%);
+     border-radius: 2rem;
+     padding: 2%;
+}
+#perAcademic{
+    background-color: hsl(180, 87%, 48%);
+}
+#perLab{
+    background-color: hsl(60, 56%, 91%);
+}
+.Encabezado{
+    background-color: hsl(240, 55%, 55%);
+}
